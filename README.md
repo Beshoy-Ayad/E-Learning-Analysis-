@@ -1,41 +1,29 @@
-# E-Learning-Analysis-
+# E-Learning market analysis
 
-## supervisor
+Team project analysing the E-learning market: dataset collection, cleaning, exploratory analysis and a presentation of the findings.
 
-- ## Dr. Amal Mahmoud
-
----
-
-## By
-
-- ### Engy Nagy
-
-#### Jessyali555@yahoo.com
-
-- ### Beshoy Ayad
-
-#### Beshoy.Ayad@gmail.com
-
-- ### Micheal Nabil
-
-#### Nabilyoussefgabrielmicheal@gmail.com
-
-- ### Said Serry
-
-#### saidelbermawy9@gmail.com
+**Supervisor:** Dr. Amal Mahmoud
+**Team:** Engy Nagy, Beshoy Ayad, Micheal Nabil, Said Serry
 
 ## Overview
 
-This project analyzes the E-learning market, identifying patterns and insights using various data analysis techniques.
+This project analyses the E-learning market, identifying patterns and insights using various data analysis techniques.
 
 ## Features
 
-- **Dataset Collection**: Multiple datasets sourced from reputable E-learning platforms.
-- **Data Cleaning**: Processed and cleaned datasets for accurate analysis.
-- **Exploratory Data Analysis (EDA)**: Visualizations and statistical analysis to uncover insights.
+- **Dataset collection**: multiple datasets sourced from reputable E-learning platforms.
+- **Data cleaning**: processed and cleaned datasets for accurate analysis.
+- **Exploratory data analysis**: visualisations and statistical analysis to uncover insights.
+
+## Structure
+
+- `Raw Data/` - the source datasets
+- `Cleaned Data/` - cleaned and prepared data
+- `Python/`, `R/`, `SQL/` - the analysis code
+- `Tablaeu/` - Tableau workbook
+- `Presentation/` - the final presentation
+- `DataBase/` - the database used for the SQL side
 
 ## Dataset source
 
-- **Link** : https://analyse.kmi.open.ac.uk/open_dataset#description
-
-- **Presentation** : [https://github.com/Beshoy-Ayad/E-Learning-Analysis-/tree/main/Presentation/E-Learning data analysis project1.pptx](https://github.com/Beshoy-Ayad/E-Learning-Analysis-/blob/main/Presentation/E-Learning%20data%20analysis%20project1.pptx)
+Open University Learning Analytics Dataset: https://analyse.kmi.open.ac.uk/open_dataset#description
